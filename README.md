@@ -53,4 +53,9 @@ To build a predictive model that classifies the severity of road accidents based
 - A. Baharudin and M. Al Mamun, "Analyzing accident data using machine learning approaches," Transportation Research Procedia, vol. 45, pp. 74-81, 2020.
 - T. Yoon, K. Cho and J. Park, "Machine learning-based traffic accident severity analysis using high-dimensional data," IEEE Transactions on Intelligent Transportation Systems, vol. 22, no. 7, pp. 4085-4095, 2021.
 # traffic-accident-severity-using-uk-dataset-ml-project
-# traffic-accident-severity-using-uk-dataset-ml-project
+
+---
+
+## Author
+
+**Ayela Ahsan**
